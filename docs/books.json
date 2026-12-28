@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T13:42:12Z",
+  "generatedAt": "2026-12-28T15:08:21Z",
   "site": "Rextbooks Library",
   "books": [
     {
@@ -51,9 +51,9 @@
       "chapters": 11,
       "sections": 42,
       "previewHeading": "What psychology is",
-      "preview": "Psychology is often defined simply as the scientific study of mind and behavior, but this tidy two-word phrase glosses over a sprawling, ambitious…",
+      "preview": "At its core, psychology is the scientific study of mind and behavior. While everyday human intuition often treats thoughts, feelings, and actions as…",
       "publishedAt": "2026-12-28T13:42:12Z",
-      "updatedAt": "2026-12-28T13:42:12Z"
+      "updatedAt": "2026-12-28T15:08:21Z"
     }
   ]
 }
