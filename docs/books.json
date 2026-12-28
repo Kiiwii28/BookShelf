@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-28T13:40:19Z",
+  "site": "Rextbooks Library",
+  "books": [
+    {
+      "slug": "short-history-of-the-world",
+      "bookId": "23c8954f11384c25980c5abc4a735ae4",
+      "title": "Short History of The World",
+      "topic": "Short History of The World",
+      "author": "",
+      "blurb": "A textbook on Short History of The World.",
+      "path": "books/short-history-of-the-world/index.html",
+      "palette": {
+        "key": "futuristic",
+        "label": "Futuristic",
+        "roles": {
+          "bg": "#FBFAFE",
+          "text": "#11052C",
+          "heading": "#3D087B",
+          "accent": "#F43B86",
+          "muted": "#8A7CA8"
+        }
+      },
+      "chapters": 4,
+      "sections": 4,
+      "previewHeading": "Divergent Paths of Governance",
+      "preview": "The divergence in governance between Western and Eastern civilizations is not merely a matter of administrative preference; it is a fundamental…",
+      "publishedAt": "2026-12-28T13:40:19Z",
+      "updatedAt": "2026-12-28T13:40:19Z"
+    }
+  ]
+}
