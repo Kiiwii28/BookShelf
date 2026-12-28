@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T13:40:19Z",
+  "generatedAt": "2026-12-28T13:42:12Z",
   "site": "Rextbooks Library",
   "books": [
     {
@@ -28,6 +28,32 @@
       "preview": "The divergence in governance between Western and Eastern civilizations is not merely a matter of administrative preference; it is a fundamental…",
       "publishedAt": "2026-12-28T13:40:19Z",
       "updatedAt": "2026-12-28T13:40:19Z"
+    },
+    {
+      "slug": "psychology-101",
+      "bookId": "4cb14938f5c54707a3e624bbbbbacc12",
+      "title": "Psychology 101",
+      "topic": "Psychology 101",
+      "author": "",
+      "blurb": "A textbook on Psychology 101.",
+      "path": "books/psychology-101/index.html",
+      "palette": {
+        "key": "custom-0f6e9fc157",
+        "label": "Lotus",
+        "roles": {
+          "bg": "#FFF9F5",
+          "text": "#640202",
+          "heading": "#00856F",
+          "accent": "#BE0483",
+          "muted": "#D7569B"
+        }
+      },
+      "chapters": 11,
+      "sections": 42,
+      "previewHeading": "What psychology is",
+      "preview": "Psychology is often defined simply as the scientific study of mind and behavior, but this tidy two-word phrase glosses over a sprawling, ambitious…",
+      "publishedAt": "2026-12-28T13:42:12Z",
+      "updatedAt": "2026-12-28T13:42:12Z"
     }
   ]
 }
