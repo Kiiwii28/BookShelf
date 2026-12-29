@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T15:08:21Z",
+  "generatedAt": "2026-12-29T09:43:00Z",
   "site": "Rextbooks Library",
   "books": [
     {
@@ -54,6 +54,32 @@
       "preview": "At its core, psychology is the scientific study of mind and behavior. While everyday human intuition often treats thoughts, feelings, and actions as…",
       "publishedAt": "2026-12-28T13:42:12Z",
       "updatedAt": "2026-12-28T15:08:21Z"
+    },
+    {
+      "slug": "the-mind-as-a-machine",
+      "bookId": "ff858d7a7fd84354ae558ca374b23045",
+      "title": "The Mind as a Machine",
+      "topic": "The Mind as a Machine",
+      "author": "",
+      "blurb": "A textbook on The Mind as a Machine.",
+      "path": "books/the-mind-as-a-machine/index.html",
+      "palette": {
+        "key": "custom-118f1f0166",
+        "label": "Terminal",
+        "roles": {
+          "bg": "#022740",
+          "text": "#B4CFD5",
+          "heading": "#00E6BF",
+          "accent": "#FF3300",
+          "muted": "#11FF00"
+        }
+      },
+      "chapters": 10,
+      "sections": 90,
+      "previewHeading": "A First Look at The Mind as a Machine",
+      "preview": "We have lived for centuries with a categorical error in how we view ourselves. We separate the wet, breathing machinery of our skulls from the cold…",
+      "publishedAt": "2026-12-29T09:43:00Z",
+      "updatedAt": "2026-12-29T09:43:00Z"
     }
   ]
 }
