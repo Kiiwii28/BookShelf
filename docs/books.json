@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T14:03:19Z",
+  "generatedAt": "2026-12-29T14:10:59Z",
   "site": "Rextbooks Library",
   "books": [
     {
@@ -64,14 +64,14 @@
       "blurb": "A textbook on The Mind as a Machine.",
       "path": "books/the-mind-as-a-machine/index.html",
       "palette": {
-        "key": "custom-1bab96c5f0",
-        "label": "Ocean",
+        "key": "custom-80cf8d27d8",
+        "label": "Terminal3",
         "roles": {
-          "bg": "#F5FFFA",
-          "text": "#000000",
-          "heading": "#1FA87A",
-          "accent": "#78A867",
-          "muted": "#73C133"
+          "bg": "#022740",
+          "text": "#C9E7ED",
+          "heading": "#00C8D6",
+          "accent": "#E524FF",
+          "muted": "#11FF00"
         }
       },
       "chapters": 10,
@@ -79,7 +79,7 @@
       "previewHeading": "A First Look at The Mind as a Machine",
       "preview": "We have lived for centuries with a categorical error in how we view ourselves. We separate the wet, breathing machinery of our skulls from the cold…",
       "publishedAt": "2026-12-29T09:43:00Z",
-      "updatedAt": "2026-12-29T14:03:19Z"
+      "updatedAt": "2026-12-29T14:10:59Z"
     }
   ]
 }
