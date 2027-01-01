@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T14:10:59Z",
+  "generatedAt": "2027-01-01T07:23:38Z",
   "site": "Rextbooks Library",
   "books": [
     {
@@ -80,6 +80,32 @@
       "preview": "We have lived for centuries with a categorical error in how we view ourselves. We separate the wet, breathing machinery of our skulls from the cold…",
       "publishedAt": "2026-12-29T09:43:00Z",
       "updatedAt": "2026-12-29T14:10:59Z"
+    },
+    {
+      "slug": "south-african-diplomacy",
+      "bookId": "4d603aefdb4e4b839b77486696ee7bfe",
+      "title": "South African Diplomacy",
+      "topic": "South African Diplomacy",
+      "author": "",
+      "blurb": "A textbook on South African Diplomacy.",
+      "path": "books/south-african-diplomacy/index.html",
+      "palette": {
+        "key": "cool",
+        "label": "Cool",
+        "roles": {
+          "bg": "#F4FAFE",
+          "text": "#010038",
+          "heading": "#3282B8",
+          "accent": "#00909E",
+          "muted": "#7FA9C3"
+        }
+      },
+      "chapters": 5,
+      "sections": 2,
+      "previewHeading": "Historical Antecedents and the Pre-1994 Diplomatic Inheritance",
+      "preview": "The foreign policy of democratic South Africa is often presented as a decisive break with the past. At the level of professed values, the break is…",
+      "publishedAt": "2027-01-01T07:23:38Z",
+      "updatedAt": "2027-01-01T07:23:38Z"
     }
   ]
 }
